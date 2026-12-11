@@ -105,6 +105,7 @@ html.showcase-static .scrolly-slide, .scrolly-slide { position: relative; max-wi
 .case-scale-track { background: var(--track-bg); }
 .case-scale-fill { background: var(--accent-cyan); }
 .case-evidence small { color: var(--text-secondary); }
+.case-flow small { display: block; margin-top: 14px; line-height: 1.5; }
 .case-flow-steps span { background: var(--bg-card); border-color: var(--border-subtle); color: var(--text-secondary); }
 .case-flow-steps b { color: var(--text-muted); }
 .editorial-actions { grid-column: 2; grid-row: 4; align-self: end; margin-top: 12px; }

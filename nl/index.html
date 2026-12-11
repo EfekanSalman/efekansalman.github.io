@@ -93,7 +93,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://efekansalman.github.io/#axonlm",
       "name": "AxonLM",
-      "description": "PyTorch GPT-2 research codebase with feed-forward activation probes. The repository reports AUC 0.963 for neuroanatomical decoding on the Allen Brain Atlas.",
+      "description": "PyTorch GPT-2 research codebase with feed-forward activation probes. The original 90-pair probe reported AUC 0.963; later follow-up evaluations used a different sample.",
       "codeRepository": "https://github.com/EfekanSalman/AxonLM",
       "creator": {
         "@id": "https://efekansalman.github.io/#person"
@@ -103,7 +103,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://efekansalman.github.io/#neuroconscious",
       "name": "NeuroConscious",
-      "description": "Modular Python testbed for agents with internal state, mood, motivation, and environment interaction.",
+      "description": "Agent-based Python testbed for pre-registered experiments on consciousness-inspired mechanisms, with ablations, controls, negative results, and documented corrections.",
       "codeRepository": "https://github.com/EfekanSalman/NeuroConscious",
       "creator": {
         "@id": "https://efekansalman.github.io/#person"
@@ -216,16 +216,17 @@
             <div><dt data-i18n="case_problem">Probleem</dt><dd data-i18n="case_axon_problem">Kunnen transformerrepresentaties neuroanatomische connectiviteit vastleggen?</dd></div>
             <div><dt data-i18n="case_contribution">Mijn bijdrage</dt><dd data-i18n="case_axon_contribution">Ik bouwde de modulaire PyTorch GPT-2-onderzoeksbasis en FFN-probescripts.</dd></div>
             <div><dt data-i18n="case_method">Methode</dt><dd data-i18n="case_axon_method">Lineaire probes op feed-forward-activaties, vergeleken met connectiviteit uit de Allen Brain Atlas.</dd></div>
-            <div><dt data-i18n="case_result">Resultaat</dt><dd data-i18n="case_axon_result">De repository rapporteert AUC 0,963 voor neuroanatomische decodering.</dd></div>
+            <div><dt data-i18n="case_result">Resultaat</dt><dd data-i18n="case_axon_result">De eerste probe met 90 paren rapporteerde AUC 0,963; latere evaluaties gebruiken een andere steekproef.</dd></div>
           </dl>
-          <div class="case-evidence case-auc" role="img" aria-label="Gerapporteerde AxonLM-AUC: 0,963 op een schaal van nul tot één" data-i18n-aria-label="case_axon_chart_label">
+          <div class="case-evidence case-auc" role="img" aria-label="Oorspronkelijke AxonLM-probe: AUC 0,963 op 90 paren; niet direct vergelijkbaar met latere resultaten op 1.500 paren" data-i18n-aria-label="case_axon_chart_label">
             <div class="case-evidence-top"><span data-i18n="case_axon_visual_label">GERAPPORTEERDE AUC</span><strong>0.963</strong></div>
             <div class="case-scale"><span>0</span><span>1</span></div>
             <div class="case-scale-track"><span class="case-scale-fill"></span></div>
-            <small data-i18n="case_axon_visual_note">Waarde uit de AxonLM-repository; dit is een schaalmarkering, geen ROC-curve.</small>
+            <small data-i18n="case_axon_visual_note">Eerste probe: 90 paren. De latere vergelijking met 1.500 paren is niet direct vergelijkbaar; dit is geen ROC-curve.</small>
           </div>
           <div class="editorial-actions">
             <a href="https://github.com/EfekanSalman/AxonLM" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="case_source">Code en methoden op GitHub</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/EfekanSalman/axonlm-jepa/blob/master/Findings.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><span data-i18n="case_axon_comparison_link">Lees de vervolgvergelijking</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
@@ -236,19 +237,21 @@
             <span class="editorial-act" data-i18n="case_neuro_act">CASE 02 // COGNITIEVE ARCHITECTUUR</span>
             <span class="editorial-badge" data-i18n="case_neuro_badge">Agentsimulatie</span>
           </div>
-          <h2 class="editorial-title" data-i18n="case_neuro_title">NeuroConscious: uitbreidbare testomgeving voor agents</h2>
+          <h2 class="editorial-title" data-i18n="case_neuro_title">NeuroConscious: theorieën toetsen aan eenvoudige baselines</h2>
           <dl class="case-facts">
-            <div><dt data-i18n="case_problem">Probleem</dt><dd data-i18n="case_neuro_problem">Hoe beïnvloeden interne behoeften en stemming beslissingen van een agent in een virtuele wereld?</dd></div>
-            <div><dt data-i18n="case_contribution">Mijn bijdrage</dt><dd data-i18n="case_neuro_contribution">Ik ontwierp de modulaire agentarchitectuur en de onderdelen voor interne toestand, stemming en motivatie.</dd></div>
-            <div><dt data-i18n="case_method">Methode</dt><dd data-i18n="case_neuro_method">Objectgeoriënteerde Python-modules koppelen de interne toestand aan actiekeuze en omgevingsinteractie.</dd></div>
-            <div><dt data-i18n="case_result">Resultaat</dt><dd data-i18n="case_neuro_result">Een open-source testomgeving voor autonoom, biologisch geïnspireerd gedrag.</dd></div>
+            <div><dt data-i18n="case_problem">Probleem</dt><dd data-i18n="case_neuro_problem">Verbeteren bewustzijnsgeïnspireerde mechanismen agentgedrag meer dan eenvoudige alternatieven?</dd></div>
+            <div><dt data-i18n="case_contribution">Mijn bijdrage</dt><dd data-i18n="case_neuro_contribution">Ik bouwde de testomgeving en publiceerde vooraf geregistreerde experimenten, negatieve resultaten en correcties.</dd></div>
+            <div><dt data-i18n="case_method">Methode</dt><dd data-i18n="case_neuro_method">Zes theoriegebonden eigenschappen getest met ablaties, controles en vergelijkingen met vaste zaden.</dd></div>
+            <div><dt data-i18n="case_result">Resultaat</dt><dd data-i18n="case_neuro_result">Homeostatische regeling, begrensd geheugen en verkenning hadden herhaalbare effecten; eenvoudige referenties evenaarden vaak de theoriemechanismen.</dd></div>
           </dl>
           <div class="case-evidence case-flow">
-            <span class="case-flow-label" data-i18n="case_architecture">ARCHITECTUUROVERZICHT</span>
-            <div class="case-flow-steps"><span data-i18n="case_neuro_flow_1">Interne toestand</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_2">Stemming en motivatie</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_3">Actie van agent</span></div>
+            <span class="case-flow-label" data-i18n="case_neuro_evidence_label">EXPERIMENTEEL VERSLAG</span>
+            <div class="case-flow-steps"><span data-i18n="case_neuro_flow_1">Vooraf registreren</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_2">Ablatie en controle</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_3">Rapporteren en corrigeren</span></div>
+            <small data-i18n="case_neuro_scope">De bevindingen gelden voor deze simulator; ze tonen niet aan dat een agent bewust is.</small>
           </div>
           <div class="editorial-actions">
             <a href="https://github.com/EfekanSalman/NeuroConscious" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="case_source">Code en methoden op GitHub</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/EfekanSalman/NeuroConscious/blob/master/experiments/WRITEUP.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><span data-i18n="case_neuro_findings_link">Lees de bevindingen</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
@@ -315,7 +318,7 @@
         </div>
         <div class="about-stat-card">
           <div class="stat-highlight">AUC 0.963</div>
-          <div class="stat-desc" data-i18n="stat_axon_desc">Neuroanatomische decodeernauwkeurigheid op de Allen Brain Atlas (AxonLM)</div>
+          <div class="stat-desc" data-i18n="stat_axon_desc">Gerapporteerde AUC van de oorspronkelijke AxonLM-probe met 90 paren; zie de onderzoekscontext hierboven.</div>
         </div>
         <div class="about-stat-card">
           <div class="stat-highlight">LIF & SNN</div>
@@ -371,13 +374,13 @@
               </svg>
             </a>
           </div>
-          <h3 class="bento-title">BrainDecode & Neural Dynamics</h3>
-          <p class="bento-desc" data-i18n="braindecode_desc">Het decoderen van hersenconnectiviteit, cognitieve verwarringstoestanden en EEG-tijdreeksen met Brian2 en signaalverwerkingspijplijnen.</p>
+          <h3 class="bento-title">BrainDecode</h3>
+          <p class="bento-desc" data-i18n="braindecode_desc">Geziene beelden uit BOLD5000-fMRI-signalen decoderen naar CLIP-kenmerken en visuele stimuli terugvinden of reconstrueren.</p>
           <div class="bento-footer">
             <div class="tech-tags">
-              <span>Brian2</span>
-              <span>EEG Signals</span>
-              <span>SciPy</span>
+              <span>fMRI</span>
+              <span>CLIP</span>
+              <span>PyTorch</span>
             </div>
             <a class="gh-link-pill" href="https://github.com/EfekanSalman/BrainDecode" target="_blank">
               <span data-i18n="view_project">Bekijk</span>

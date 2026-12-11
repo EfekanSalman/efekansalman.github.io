@@ -93,7 +93,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://efekansalman.github.io/#axonlm",
       "name": "AxonLM",
-      "description": "PyTorch GPT-2 research codebase with feed-forward activation probes. The repository reports AUC 0.963 for neuroanatomical decoding on the Allen Brain Atlas.",
+      "description": "PyTorch GPT-2 research codebase with feed-forward activation probes. The original 90-pair probe reported AUC 0.963; later follow-up evaluations used a different sample.",
       "codeRepository": "https://github.com/EfekanSalman/AxonLM",
       "creator": {
         "@id": "https://efekansalman.github.io/#person"
@@ -103,7 +103,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://efekansalman.github.io/#neuroconscious",
       "name": "NeuroConscious",
-      "description": "Modular Python testbed for agents with internal state, mood, motivation, and environment interaction.",
+      "description": "Agent-based Python testbed for pre-registered experiments on consciousness-inspired mechanisms, with ablations, controls, negative results, and documented corrections.",
       "codeRepository": "https://github.com/EfekanSalman/NeuroConscious",
       "creator": {
         "@id": "https://efekansalman.github.io/#person"
@@ -216,16 +216,17 @@
             <div><dt data-i18n="case_problem">Problem</dt><dd data-i18n="case_axon_problem">Transformer temsilleri nöroanatomik bağlantısallığı kodlayabilir mi?</dd></div>
             <div><dt data-i18n="case_contribution">Katkım</dt><dd data-i18n="case_axon_contribution">Modüler PyTorch GPT-2 araştırma altyapısını ve FFN prob betiklerini geliştirdim.</dd></div>
             <div><dt data-i18n="case_method">Yöntem</dt><dd data-i18n="case_axon_method">İleri beslemeli katman aktivasyonlarını doğrusal problarla Allen Brain Atlas bağlantısallığıyla karşılaştırdım.</dd></div>
-            <div><dt data-i18n="case_result">Sonuç</dt><dd data-i18n="case_axon_result">Proje deposu nöroanatomik çözümleme için AUC 0.963 bildiriyor.</dd></div>
+            <div><dt data-i18n="case_result">Sonuç</dt><dd data-i18n="case_axon_result">İlk 90 çiftlik prob AUC 0.963 bildirdi; sonraki değerlendirmeler farklı bir örneklem kullandı.</dd></div>
           </dl>
-          <div class="case-evidence case-auc" role="img" aria-label="AxonLM için bildirilen AUC: sıfır ile bir ölçeğinde 0.963" data-i18n-aria-label="case_axon_chart_label">
+          <div class="case-evidence case-auc" role="img" aria-label="İlk AxonLM probu: 90 çiftte bildirilen AUC 0.963; sonraki 1.500 çiftlik sonuçlarla doğrudan kıyaslanamaz" data-i18n-aria-label="case_axon_chart_label">
             <div class="case-evidence-top"><span data-i18n="case_axon_visual_label">BİLDİRİLEN AUC</span><strong>0.963</strong></div>
             <div class="case-scale"><span>0</span><span>1</span></div>
             <div class="case-scale-track"><span class="case-scale-fill"></span></div>
-            <small data-i18n="case_axon_visual_note">AxonLM deposunda bildirilen değer; bu bir ROC eğrisi değil, ölçek işaretidir.</small>
+            <small data-i18n="case_axon_visual_note">İlk prob: 90 çift. Sonraki 1.500 çiftlik karşılaştırmayla doğrudan kıyaslanamaz; bu bir ROC eğrisi değildir.</small>
           </div>
           <div class="editorial-actions">
             <a href="https://github.com/EfekanSalman/AxonLM" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="case_source">Kod ve yöntemler GitHub'da</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/EfekanSalman/axonlm-jepa/blob/master/Findings.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><span data-i18n="case_axon_comparison_link">Sonraki karşılaştırmayı oku</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
@@ -236,19 +237,21 @@
             <span class="editorial-act" data-i18n="case_neuro_act">VAKA 02 // BİLİŞSEL MİMARİ</span>
             <span class="editorial-badge" data-i18n="case_neuro_badge">Etmen simülasyonu</span>
           </div>
-          <h2 class="editorial-title" data-i18n="case_neuro_title">NeuroConscious: genişletilebilir etmen deney alanı</h2>
+          <h2 class="editorial-title" data-i18n="case_neuro_title">NeuroConscious: kuramları basit referanslarla sınamak</h2>
           <dl class="case-facts">
-            <div><dt data-i18n="case_problem">Problem</dt><dd data-i18n="case_neuro_problem">İçsel ihtiyaçlar ve ruh hâli sanal dünyadaki etmen kararlarını nasıl etkiler?</dd></div>
-            <div><dt data-i18n="case_contribution">Katkım</dt><dd data-i18n="case_neuro_contribution">Modüler etmen mimarisini; içsel durum, ruh hâli ve motivasyon bileşenlerini tasarladım.</dd></div>
-            <div><dt data-i18n="case_method">Yöntem</dt><dd data-i18n="case_neuro_method">Nesne yönelimli Python modülleri değişen içsel durumu eylem seçimi ve ortam etkileşimine bağlıyor.</dd></div>
-            <div><dt data-i18n="case_result">Sonuç</dt><dd data-i18n="case_neuro_result">Biyolojik esinli otonom davranışı denemek için açık kaynaklı bir deney alanı.</dd></div>
+            <div><dt data-i18n="case_problem">Problem</dt><dd data-i18n="case_neuro_problem">Bilinç kuramlarından esinlenen mekanizmalar, etmen davranışını daha basit alternatiflerden fazla iyileştiriyor mu?</dd></div>
+            <div><dt data-i18n="case_contribution">Katkım</dt><dd data-i18n="case_neuro_contribution">Etmen deney ortamını geliştirdim; ön kayıtlı deneyleri, olumsuz sonuçları ve düzeltmeleri yayımladım.</dd></div>
+            <div><dt data-i18n="case_method">Yöntem</dt><dd data-i18n="case_neuro_method">Altı kuram temelli özelliği bileşen çıkarma deneyleri, kontroller ve sabit tohumlu karşılaştırmalarla sınadım.</dd></div>
+            <div><dt data-i18n="case_result">Sonuç</dt><dd data-i18n="case_neuro_result">Homeostatik denetim, sınırlı bellek ve keşif tekrar eden etkiler gösterdi; basit referanslar kuram temelli mekanizmalara çoğu kez yetişti.</dd></div>
           </dl>
           <div class="case-evidence case-flow">
-            <span class="case-flow-label" data-i18n="case_architecture">MİMARİ AKIŞ</span>
-            <div class="case-flow-steps"><span data-i18n="case_neuro_flow_1">İçsel durum</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_2">Ruh hâli ve motivasyon</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_3">Etmen eylemi</span></div>
+            <span class="case-flow-label" data-i18n="case_neuro_evidence_label">DENEY KAYDI</span>
+            <div class="case-flow-steps"><span data-i18n="case_neuro_flow_1">Ön kayıt</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_2">Bileşen çıkarma ve kontrol</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_3">Rapor ve düzeltme</span></div>
+            <small data-i18n="case_neuro_scope">Bulgular bu simülatörle sınırlıdır; bir etmenin bilinçli olduğunu göstermez.</small>
           </div>
           <div class="editorial-actions">
             <a href="https://github.com/EfekanSalman/NeuroConscious" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="case_source">Kod ve yöntemler GitHub'da</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/EfekanSalman/NeuroConscious/blob/master/experiments/WRITEUP.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><span data-i18n="case_neuro_findings_link">Bulguları oku</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
@@ -315,7 +318,7 @@
         </div>
         <div class="about-stat-card">
           <div class="stat-highlight">AUC 0.963</div>
-          <div class="stat-desc" data-i18n="stat_axon_desc">Allen Brain Atlas üzerinde nöroanatomik çözme doğruluğu (AxonLM)</div>
+          <div class="stat-desc" data-i18n="stat_axon_desc">AxonLM'nin ilk 90 bağlantı çiftiyle yapılan probunda bildirilen AUC; araştırma bağlamı yukarıda.</div>
         </div>
         <div class="about-stat-card">
           <div class="stat-highlight">LIF & SNN</div>
@@ -371,13 +374,13 @@
               </svg>
             </a>
           </div>
-          <h3 class="bento-title">BrainDecode & Neural Dynamics</h3>
-          <p class="bento-desc" data-i18n="braindecode_desc">Brian2 ve sinyal işleme boru hatları kullanarak beyin konnektivitesi, zihinsel karmaşıklık durumları ve EEG zaman serilerinin deşifre edilmesi.</p>
+          <h3 class="bento-title">BrainDecode</h3>
+          <p class="bento-desc" data-i18n="braindecode_desc">BOLD5000 fMRI sinyallerinden izlenen görüntüleri CLIP özelliklerine çözümleyip görsel uyaranları bulma veya yeniden oluşturma.</p>
           <div class="bento-footer">
             <div class="tech-tags">
-              <span>Brian2</span>
-              <span>EEG Signals</span>
-              <span>SciPy</span>
+              <span>fMRI</span>
+              <span>CLIP</span>
+              <span>PyTorch</span>
             </div>
             <a class="gh-link-pill" href="https://github.com/EfekanSalman/BrainDecode" target="_blank">
               <span data-i18n="view_project">İncele</span>
