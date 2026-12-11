@@ -659,6 +659,14 @@ Object.keys(labTranslations).forEach((lang) => Object.assign(translations[lang],
 const calmTranslations = {"en":{"theme_cyan":"Light","theme_violet":"Warm","theme_indigo":"Dark","hero_intro":"I explore the meeting point of computational neuroscience and bio-inspired AI through open, testable projects.","showcase_tag":"SELECTED WORK","showcase_title":"Research in practice.","showcase_intro":"Three projects that connect neural systems, language models, and agent behavior."},"tr":{"theme_cyan":"Açık","theme_violet":"Sıcak","theme_indigo":"Koyu","hero_intro":"Hesaplamalı nörobilim ve biyo-ilhamlı yapay zekânın kesişimini açık, sınanabilir projelerle araştırıyorum.","showcase_tag":"SEÇİLMİŞ ÇALIŞMALAR","showcase_title":"Araştırmanın uygulaması.","showcase_intro":"Sinir sistemlerini, dil modellerini ve etmen davranışını bir araya getiren üç proje."},"fr":{"theme_cyan":"Clair","theme_violet":"Chaud","theme_indigo":"Sombre","hero_intro":"J'explore la rencontre des neurosciences computationnelles et de l'IA bio-inspirée à travers des projets ouverts et vérifiables.","showcase_tag":"PROJETS CHOISIS","showcase_title":"La recherche en pratique.","showcase_intro":"Trois projets reliant systèmes neuronaux, modèles de langage et comportement d'agents."},"nl":{"theme_cyan":"Licht","theme_violet":"Warm","theme_indigo":"Donker","hero_intro":"Ik verken het raakvlak tussen computationele neurowetenschap en bio-geïnspireerde AI met open, toetsbare projecten.","showcase_tag":"GESELECTEERD WERK","showcase_title":"Onderzoek in de praktijk.","showcase_intro":"Drie projecten die neurale systemen, taalmodellen en agentgedrag verbinden."}};
 Object.keys(calmTranslations).forEach((lang) => Object.assign(translations[lang], calmTranslations[lang]));
 
+const methodTranslations = {
+  en: { nav_skills: "Methods", skills_tag: "05 // RESEARCH PRACTICE", skills_title: "Methods & tools", methods_intro: "What I use in open projects, with the code behind each example.", method_probe_title: "Model probing", method_probe_desc: "Linear probes on language-model activations, checked against brain connectivity data.", method_experiment_title: "Controlled experiments", method_experiment_desc: "Theory-derived tests with ablations, controls and seeded comparisons.", method_spiking_title: "Spiking simulation", method_spiking_desc: "Leaky integrate-and-fire neurons, spike-timing plasticity and lateral inhibition.", method_decode_title: "Neural decoding", method_decode_desc: "Mapping BOLD5000 fMRI signals into CLIP feature space to retrieve visual stimuli.", method_source: "View code" },
+  tr: { nav_skills: "Yöntemler", skills_tag: "05 // ARAŞTIRMA PRATİĞİ", skills_title: "Yöntemler ve araçlar", methods_intro: "Projelerimde kullandığım yöntemler ve her örneğin kaynak kodu.", method_probe_title: "Model problama", method_probe_desc: "Dil modeli aktivasyonlarını doğrusal problarla beyin bağlantısallığı verilerine karşı sınama.", method_experiment_title: "Kontrollü deneyler", method_experiment_desc: "Kuram temelli testler, bileşen çıkarma deneyleri, kontroller ve sabit tohumlu karşılaştırmalar.", method_spiking_title: "Spike simülasyonu", method_spiking_desc: "LIF nöronları, spike zamanlamasına bağlı plastisite ve yanal inhibisyon.", method_decode_title: "Sinirsel çözümleme", method_decode_desc: "Görsel uyaranları bulmak için BOLD5000 fMRI sinyallerini CLIP özellik uzayına eşleme.", method_source: "Kodu incele" },
+  fr: { nav_skills: "Méthodes", skills_tag: "05 // PRATIQUE DE RECHERCHE", skills_title: "Méthodes et outils", methods_intro: "Les méthodes utilisées dans mes projets, avec le code de chaque exemple.", method_probe_title: "Sondage de modèles", method_probe_desc: "Sondes linéaires sur les activations d'un modèle de langage, confrontées aux données de connectivité cérébrale.", method_experiment_title: "Expériences contrôlées", method_experiment_desc: "Tests issus de théories, ablations, contrôles et comparaisons à graines fixées.", method_spiking_title: "Simulation à impulsions", method_spiking_desc: "Neurones LIF, plasticité dépendante du temps des impulsions et inhibition latérale.", method_decode_title: "Décodage neuronal", method_decode_desc: "Projection des signaux IRMf BOLD5000 dans l'espace de caractéristiques CLIP pour retrouver des stimuli visuels.", method_source: "Voir le code" },
+  nl: { nav_skills: "Methoden", skills_tag: "05 // ONDERZOEKSPRAKTIJK", skills_title: "Methoden en tools", methods_intro: "Methoden uit mijn projecten, met de broncode achter elk voorbeeld.", method_probe_title: "Modelprobes", method_probe_desc: "Lineaire probes op taalmodelactivaties, getoetst aan gegevens over hersenverbindingen.", method_experiment_title: "Gecontroleerde experimenten", method_experiment_desc: "Theoretisch afgeleide tests met ablaties, controles en vergelijkingen met vaste zaden.", method_spiking_title: "Spikesimulatie", method_spiking_desc: "LIF-neuronen, spike timing plasticiteit en laterale remming.", method_decode_title: "Neurale decodering", method_decode_desc: "BOLD5000-fMRI-signalen koppelen aan de CLIP-kenmerkruimte om visuele stimuli terug te vinden.", method_source: "Bekijk code" }
+};
+Object.keys(methodTranslations).forEach((lang) => Object.assign(translations[lang], methodTranslations[lang]));
+
 // ─── THEME PALETTES & SWITCHER ───────────────────────────────────────────────
 const themePalettes = {
   cyan: { neuronColor: "rgba(110, 137, 172, ", spikeColor: "rgba(73, 112, 163, ", synapseColor: "rgba(150, 170, 196, ", oscColor: "#2463aa", brainPoint: 0x6685ac, brainTract: 0x91a7c1, brainSpark: 0x7594b9 },
@@ -1152,25 +1160,6 @@ async function loadGithubStats() {
   }
 }
 
-// ─── SKILL BARS ANIMATION ────────────────────────────────────────────────────
-function animateSkillBars() {
-  const bars = document.querySelectorAll(".skill-bar-fill");
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const bar = entry.target;
-          const target = bar.getAttribute("data-width");
-          bar.style.width = target + "%";
-          observer.unobserve(bar);
-        }
-      });
-    },
-    { threshold: 0.2 }
-  );
-  bars.forEach((bar) => observer.observe(bar));
-}
-
 // ─── NEUROAI SCROLLYTELLING & LENIS ENGINE ──────────────────────────────────
 let activeLenis = null;
 
@@ -1439,5 +1428,4 @@ document.addEventListener("DOMContentLoaded", () => {
   document.documentElement.classList.add("showcase-static");
 
   loadGithubStats();
-  animateSkillBars();
 });

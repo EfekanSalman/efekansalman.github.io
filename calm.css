@@ -113,21 +113,28 @@ html.showcase-static .scrolly-slide, .scrolly-slide { position: relative; max-wi
 .section-header { margin-bottom: 30px; }
 .section-tag { color: var(--accent-cyan); font: 650 .75rem var(--font-body); letter-spacing: .08em; margin-bottom: 10px; }
 .section-title { font: 700 clamp(2rem,3vw,2.8rem)/1.15 var(--font-body); letter-spacing: -.045em; }
-.about-card, .about-stat-card, .bento-card, .research-card, .gh-stat-card, .gh-languages, .skill-group, .lang-card, .social-btn { background: var(--bg-card); border: 1px solid var(--border-glass); backdrop-filter: none; box-shadow: var(--glow-card); }
+.about-card, .about-stat-card, .bento-card, .research-card, .gh-stat-card, .gh-languages, .lang-card, .social-btn { background: var(--bg-card); border: 1px solid var(--border-glass); backdrop-filter: none; box-shadow: var(--glow-card); }
 .about-card:hover, .about-stat-card:hover, .bento-card:hover, .research-card:hover, .gh-stat-card:hover, .lang-card:hover, .social-btn:hover { transform: none; background: var(--bg-card); border-color: var(--border-active); box-shadow: 0 15px 38px rgba(27,48,74,.075); }
 .bento-card::before { display: none; }
-.stat-highlight, .bento-title, .research-id, .gh-stat-value, .skill-group-title { font-family: var(--font-body); color: var(--text-primary); text-shadow: none; letter-spacing: -.025em; }
+.stat-highlight, .bento-title, .research-id, .gh-stat-value { font-family: var(--font-body); color: var(--text-primary); text-shadow: none; letter-spacing: -.025em; }
 .stat-highlight { font-size: 2rem; }
 .bento-title { font-size: 1.3rem; }
 .research-id { font-size: 1rem; }
 .gh-stat-value { font-size: 1.9rem; }
-.skill-group-title { font-size: 1.1rem; }
 .about-lead, .about-sub, .bento-desc, .research-sub, .contact-subtitle { text-shadow: none; }
 .badge-accent, .badge-tag, .tech-tags span, .lang-pill { background: var(--surface-soft); color: var(--text-secondary); border: 1px solid var(--border-subtle); backdrop-filter: none; }
-.gh-link-pill, .skill-pct { color: var(--accent-cyan); }
-.lang-bar-bg, .skill-bar-bg { background: var(--track-bg); border: none; }
-.lang-bar-fill, .skill-bar-fill { background: var(--accent-cyan); box-shadow: none; }
-.skill-bar-fill { transition: width .5s ease; }
+.gh-link-pill { color: var(--accent-cyan); }
+.lang-bar-bg { background: var(--track-bg); border: none; }
+.lang-bar-fill { background: var(--accent-cyan); box-shadow: none; }
+.methods-intro { max-width: 640px; color: var(--text-secondary); line-height: 1.6; }
+.methods-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.method-card { display: flex; flex-direction: column; gap: 12px; min-height: 210px; padding: 28px; border-radius: 20px; background: var(--bg-card); border: 1px solid var(--border-glass); box-shadow: var(--glow-card); }
+.method-project { color: var(--accent-cyan); font-size: .75rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+.method-card h3 { margin: 0; color: var(--text-primary); font-size: 1.22rem; letter-spacing: -.025em; }
+.method-card p { margin: 0; color: var(--text-secondary); line-height: 1.6; }
+.method-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 22px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font-size: .82rem; }
+.method-footer a { color: var(--accent-cyan); font-weight: 650; text-decoration: none; }
+.method-footer a:hover { text-decoration: underline; }
 .research-icon { background: var(--surface-soft); color: var(--accent-cyan); }
 .social-btn { border-radius: 999px; }
 footer { background: var(--footer-bg); border-color: var(--border-subtle); backdrop-filter: none; color: var(--text-secondary); margin-top: 100px; }
@@ -163,6 +170,8 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   .case-evidence { margin-top: 18px; }
 }
 @media (max-width: 760px) {
+  .methods-grid { grid-template-columns: 1fr; }
+  .method-card { min-height: 0; padding: 24px; }
   .brain-3d-fullscreen-stage { display: none; }
   .hero-cinematic { min-height: auto; padding: 138px 24px 85px; }
   .hero-cinematic::before { display: none; }
