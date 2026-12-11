@@ -93,7 +93,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://efekansalman.github.io/#axonlm",
       "name": "AxonLM",
-      "description": "PyTorch GPT-2 research codebase with feed-forward activation probes. The repository reports AUC 0.963 for neuroanatomical decoding on the Allen Brain Atlas.",
+      "description": "PyTorch GPT-2 research codebase with feed-forward activation probes. The original 90-pair probe reported AUC 0.963; later follow-up evaluations used a different sample.",
       "codeRepository": "https://github.com/EfekanSalman/AxonLM",
       "creator": {
         "@id": "https://efekansalman.github.io/#person"
@@ -103,7 +103,7 @@
       "@type": "SoftwareSourceCode",
       "@id": "https://efekansalman.github.io/#neuroconscious",
       "name": "NeuroConscious",
-      "description": "Modular Python testbed for agents with internal state, mood, motivation, and environment interaction.",
+      "description": "Agent-based Python testbed for pre-registered experiments on consciousness-inspired mechanisms, with ablations, controls, negative results, and documented corrections.",
       "codeRepository": "https://github.com/EfekanSalman/NeuroConscious",
       "creator": {
         "@id": "https://efekansalman.github.io/#person"
@@ -216,16 +216,17 @@
             <div><dt data-i18n="case_problem">Problem</dt><dd data-i18n="case_axon_problem">Can transformer representations encode neuroanatomical connectivity?</dd></div>
             <div><dt data-i18n="case_contribution">My contribution</dt><dd data-i18n="case_axon_contribution">Built the modular PyTorch GPT-2 research codebase and FFN probing scripts.</dd></div>
             <div><dt data-i18n="case_method">Method</dt><dd data-i18n="case_axon_method">Linear probes on feed-forward activations, compared with Allen Brain Atlas connectivity.</dd></div>
-            <div><dt data-i18n="case_result">Result</dt><dd data-i18n="case_axon_result">The repository reports AUC 0.963 for neuroanatomical decoding.</dd></div>
+            <div><dt data-i18n="case_result">Result</dt><dd data-i18n="case_axon_result">The original 90-pair probe reported AUC 0.963; later evaluations use a different sample.</dd></div>
           </dl>
-          <div class="case-evidence case-auc" role="img" aria-label="Reported AxonLM AUC: 0.963 on a zero to one scale" data-i18n-aria-label="case_axon_chart_label">
+          <div class="case-evidence case-auc" role="img" aria-label="Original AxonLM probe: reported AUC 0.963 on 90 pairs; later 1,500-pair results are not directly comparable" data-i18n-aria-label="case_axon_chart_label">
             <div class="case-evidence-top"><span data-i18n="case_axon_visual_label">REPORTED AUC</span><strong>0.963</strong></div>
             <div class="case-scale"><span>0</span><span>1</span></div>
             <div class="case-scale-track"><span class="case-scale-fill"></span></div>
-            <small data-i18n="case_axon_visual_note">Value reported in the AxonLM repository; this is a scale marker, not a ROC curve.</small>
+            <small data-i18n="case_axon_visual_note">Original probe: 90 pairs. The later 1,500-pair comparison is not directly comparable; this marker is not a ROC curve.</small>
           </div>
           <div class="editorial-actions">
             <a href="https://github.com/EfekanSalman/AxonLM" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="case_source">Code and methods on GitHub</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/EfekanSalman/axonlm-jepa/blob/master/Findings.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><span data-i18n="case_axon_comparison_link">Read the follow-up comparison</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
@@ -236,19 +237,21 @@
             <span class="editorial-act" data-i18n="case_neuro_act">CASE 02 // COGNITIVE ARCHITECTURE</span>
             <span class="editorial-badge" data-i18n="case_neuro_badge">Agent simulation</span>
           </div>
-          <h2 class="editorial-title" data-i18n="case_neuro_title">NeuroConscious: an extensible agent testbed</h2>
+          <h2 class="editorial-title" data-i18n="case_neuro_title">NeuroConscious: testing theories against simple baselines</h2>
           <dl class="case-facts">
-            <div><dt data-i18n="case_problem">Problem</dt><dd data-i18n="case_neuro_problem">How can internal needs and mood shape an agent's decisions in a virtual world?</dd></div>
-            <div><dt data-i18n="case_contribution">My contribution</dt><dd data-i18n="case_neuro_contribution">Designed the modular agent architecture and its internal state, mood, and motivation components.</dd></div>
-            <div><dt data-i18n="case_method">Method</dt><dd data-i18n="case_neuro_method">Object-oriented Python modules connect changing internal state to action selection and environment interaction.</dd></div>
-            <div><dt data-i18n="case_result">Result</dt><dd data-i18n="case_neuro_result">An open-source testbed for experimenting with autonomous, biologically inspired behavior.</dd></div>
+            <div><dt data-i18n="case_problem">Problem</dt><dd data-i18n="case_neuro_problem">Do consciousness-inspired mechanisms improve agent behavior beyond simpler alternatives?</dd></div>
+            <div><dt data-i18n="case_contribution">My contribution</dt><dd data-i18n="case_neuro_contribution">Built the agent testbed and published pre-registered experiments, negative results and corrections.</dd></div>
+            <div><dt data-i18n="case_method">Method</dt><dd data-i18n="case_neuro_method">Tested six theory-derived properties with ablations, controls and seeded comparisons.</dd></div>
+            <div><dt data-i18n="case_result">Result</dt><dd data-i18n="case_neuro_result">Homeostatic control, bounded memory and frontier exploration had replicating effects; simpler references often matched the theory-shaped mechanisms.</dd></div>
           </dl>
           <div class="case-evidence case-flow">
-            <span class="case-flow-label" data-i18n="case_architecture">ARCHITECTURE SNAPSHOT</span>
-            <div class="case-flow-steps"><span data-i18n="case_neuro_flow_1">Internal state</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_2">Mood &amp; motivation</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_3">Agent action</span></div>
+            <span class="case-flow-label" data-i18n="case_neuro_evidence_label">EXPERIMENTAL RECORD</span>
+            <div class="case-flow-steps"><span data-i18n="case_neuro_flow_1">Pre-register</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_2">Ablate &amp; control</span><b aria-hidden="true">→</b><span data-i18n="case_neuro_flow_3">Report &amp; correct</span></div>
+            <small data-i18n="case_neuro_scope">Findings concern this simulator; they do not establish whether an agent is conscious.</small>
           </div>
           <div class="editorial-actions">
             <a href="https://github.com/EfekanSalman/NeuroConscious" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><span data-i18n="case_source">Code and methods on GitHub</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/EfekanSalman/NeuroConscious/blob/master/experiments/WRITEUP.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><span data-i18n="case_neuro_findings_link">Read the findings</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
@@ -315,7 +318,7 @@
         </div>
         <div class="about-stat-card">
           <div class="stat-highlight">AUC 0.963</div>
-          <div class="stat-desc" data-i18n="stat_axon_desc">Neuroanatomical decoding accuracy on Allen Brain Atlas (AxonLM)</div>
+          <div class="stat-desc" data-i18n="stat_axon_desc">Reported AUC from the original 90-pair AxonLM probe; see study context above.</div>
         </div>
         <div class="about-stat-card">
           <div class="stat-highlight">LIF & SNN</div>
@@ -371,13 +374,13 @@
               </svg>
             </a>
           </div>
-          <h3 class="bento-title">BrainDecode & Neural Dynamics</h3>
-          <p class="bento-desc" data-i18n="braindecode_desc">Decoding brain connectivity, cognitive confusion states, and EEG neural time-series data using Brian2 and signal processing pipelines.</p>
+          <h3 class="bento-title">BrainDecode</h3>
+          <p class="bento-desc" data-i18n="braindecode_desc">Decoding viewed images from BOLD5000 fMRI signals into CLIP feature space, then retrieving or reconstructing visual stimuli.</p>
           <div class="bento-footer">
             <div class="tech-tags">
-              <span>Brian2</span>
-              <span>EEG Signals</span>
-              <span>SciPy</span>
+              <span>fMRI</span>
+              <span>CLIP</span>
+              <span>PyTorch</span>
             </div>
             <a class="gh-link-pill" href="https://github.com/EfekanSalman/BrainDecode" target="_blank">
               <span data-i18n="view_project">View</span>

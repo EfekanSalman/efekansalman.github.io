@@ -12,8 +12,9 @@ Canonical site: https://efekansalman.github.io/
 
 ## Featured projects
 
-- AxonLM: A modular PyTorch GPT-2 research codebase with transformer feed-forward activation probes. The repository reports AUC 0.963 for neuroanatomical decoding against the Allen Brain Atlas. This number is a repository-reported result, not an independently reproduced measurement. Source: https://github.com/EfekanSalman/AxonLM
-- NeuroConscious: An open-source Python testbed for biologically inspired agent behavior, including internal state, mood, motivation, and environment interaction. Source: https://github.com/EfekanSalman/NeuroConscious
+- AxonLM: A modular PyTorch GPT-2 research codebase with transformer feed-forward activation probes. Its original 90-pair probe reported AUC 0.963. A later 1,500-pair follow-up used a different sample, so the scores are not directly comparable. These are repository-reported results, not independently reproduced measurements. Source: https://github.com/EfekanSalman/AxonLM ; follow-up: https://github.com/EfekanSalman/axonlm-jepa/blob/master/Findings.md
+- NeuroConscious: An agent-based Python testbed for pre-registered experiments on consciousness-inspired mechanisms. It reports ablations, controls, negative findings and corrections; the results apply to this simulator and do not establish agent consciousness. Source: https://github.com/EfekanSalman/NeuroConscious ; findings: https://github.com/EfekanSalman/NeuroConscious/blob/master/experiments/WRITEUP.md
+- BrainDecode: Decodes viewed images from BOLD5000 fMRI signals into CLIP feature space, then retrieves or reconstructs visual stimuli. Source: https://github.com/EfekanSalman/BrainDecode
 - Neuromorphic STDP-SNN: A spiking-network simulator using LIF neurons, STDP synaptic plasticity, and winner-take-all inhibition. No benchmark score is published on this site. Source: https://github.com/EfekanSalman/neuromorphic-stdp-snn
 
 ## Interactive learning
