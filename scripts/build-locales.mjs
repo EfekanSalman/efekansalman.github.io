@@ -70,10 +70,10 @@ function render(lang) {
   html = replaceOne(html, new RegExp('(<a href="[^"]*" hreflang="' + lang + '" lang="' + lang + '")'), '$1 aria-current="page"', 'language link');
   if (lang !== 'en') {
     html = html.replace('href="styles.css"', 'href="../styles.css"');
-    html = html.replace('href="calm.css"', 'href="../calm.css"');
+    html = html.replace('href="calm.css', 'href="../calm.css');
     html = html.replaceAll('href="assets/', 'href="../assets/');
     for (const file of ['brain-3d.js', 'synapse-canvas.js', 'script.js', 'stdp-lab.js'])
-      html = html.replace('src="' + file + '"', 'src="../' + file + '"');
+      html = html.replace('src="' + file, 'src="../' + file);
     html = html.replace('href="./" hreflang="en"', 'href="../" hreflang="en"');
     for (const code of ['tr', 'fr', 'nl'])
       html = html.replace('href="' + code + '/" hreflang="' + code + '"', 'href="../' + code + '/" hreflang="' + code + '"');
